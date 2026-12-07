@@ -14,7 +14,7 @@ public class SamRockProtocolPlugin : BaseBTCPayServerPlugin
 {
     public override IBTCPayServerPlugin.PluginDependency[] Dependencies { get; } =
     [
-        new() { Identifier = nameof(BTCPayServer), Condition = ">=2.1.6" },
+        new() { Identifier = nameof(BTCPayServer), Condition = ">=2.5.0" },
 #if BOLTZ_SUPPORT
         new() { Identifier = "BTCPayServer.Plugins.Boltz", Condition = ">=2.3.0" }
 #endif

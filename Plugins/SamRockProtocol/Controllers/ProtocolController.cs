@@ -295,7 +295,6 @@ public class ProtocolController(
 
         var storeBlob = storeData.GetStoreBlob();
         storeBlob.SetExcluded(paymentMethodId, false);
-        storeBlob.PayJoinEnabled = false;
         storeData.SetStoreBlob(storeBlob);
 
         await storeRepository.UpdateStore(storeData);
